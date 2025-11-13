@@ -136,6 +136,8 @@ Trilha de aprendizado sugerida:
 - Pesquisa com usuários
 ```
 
+E aqui está o exemplo visual de execução do sistema:
+
 -----
 
 ## 🔗 Conexão com o Tema Future Skills Lab
@@ -160,3 +162,4 @@ O CareerGuide AI contribui diretamente para os pilares do Future Skills Lab:
 ## 🔒 Licença
 
 Este é um projeto de uso acadêmico desenvolvido para a disciplina **Pensamento Computacional e Automação com Python – FIAP**.
+
