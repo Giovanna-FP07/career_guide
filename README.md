@@ -20,6 +20,7 @@ Este projeto está totalmente alinhado ao tema **Future Skills Lab**, focado no 
 * Gerar **recomendações personalizadas** com trilhas de aprendizado.
 * Oferecer uma **interface textual simples (CLI)** para interação.
 
+
 ---
 
 ## Estrutura do Projeto
@@ -138,6 +139,8 @@ Trilha de aprendizado sugerida:
 
 E aqui está o exemplo visual de execução do sistema:
 
+![Exemplo de uso do CareerGuide AI](https://github.com/user-attachments/assets/23c3c9c0-009e-4e00-acfd-531c7d39c774)
+
 -----
 
 ## 🔗 Conexão com o Tema Future Skills Lab
@@ -162,4 +165,5 @@ O CareerGuide AI contribui diretamente para os pilares do Future Skills Lab:
 ## 🔒 Licença
 
 Este é um projeto de uso acadêmico desenvolvido para a disciplina **Pensamento Computacional e Automação com Python – FIAP**.
+
 
